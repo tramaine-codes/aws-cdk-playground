@@ -21,7 +21,7 @@ export class CodePipelineStack extends cdk.Stack {
     const cdkSourceOutput = new codepipeline.Artifact();
     const cdkSourceAction = new codepipeline_actions.GitHubSourceAction({
       actionName: 'CdkSourceAction',
-      owner: 'tgillus',
+      owner: 'tramaine',
       repo: 'aws-cdk-playground',
       oauthToken: cdk.SecretValue.secretsManager('github-token'),
       output: cdkSourceOutput,
@@ -30,7 +30,7 @@ export class CodePipelineStack extends cdk.Stack {
     const lambdaSourceOutput = new codepipeline.Artifact();
     const lambdaSourceAction = new codepipeline_actions.GitHubSourceAction({
       actionName: 'LambdaSourceAction',
-      owner: 'tgillus',
+      owner: 'tramaine',
       repo: 'geo-api',
       oauthToken: cdk.SecretValue.secretsManager('github-token'),
       output: lambdaSourceOutput,

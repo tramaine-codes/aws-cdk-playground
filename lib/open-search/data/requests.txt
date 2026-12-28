@@ -4,7 +4,7 @@ curl -XGET -u 'master-user:<password>' '<domain>/movies/_search?q=mars&pretty=tr
 
 PUT _plugins/_security/api/rolesmapping/readall_and_monitor
 {
-  "users" : [ "arn:aws:iam::102551228732:user/tgillus" ]
+  "users" : [ "arn:aws:iam::102551228732:user/tramaine" ]
 }
 
 PUT _plugins/_security/api/roles/index_mappings_readall
@@ -23,7 +23,7 @@ PUT _plugins/_security/api/roles/index_mappings_readall
 
 PUT _plugins/_security/api/rolesmapping/index_mappings_readall
 {
-  "users" : [ "arn:aws:iam::102551228732:user/tgillus" ]
+  "users" : [ "arn:aws:iam::102551228732:user/tramaine" ]
 }
 
 PUT _plugins/_security/api/roles/indices_full_access
@@ -46,7 +46,7 @@ PUT _plugins/_security/api/roles/indices_full_access
 
 PUT _plugins/_security/api/rolesmapping/indices_full_access
 {
-  "users" : [ "arn:aws:iam::102551228732:user/tgillus" ]
+  "users" : [ "arn:aws:iam::102551228732:user/tramaine" ]
 }
 
 GET pay_periods/_search

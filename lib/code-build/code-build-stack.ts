@@ -12,7 +12,7 @@ export class CodeBuildStack extends cdk.Stack {
     });
     new codebuild.Project(this, 'Project', {
       source: codebuild.Source.gitHub({
-        owner: 'tgillus',
+        owner: 'tramaine',
         repo: 'geo-api',
         webhook: true,
         webhookFilters: [
